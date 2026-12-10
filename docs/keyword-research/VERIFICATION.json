@@ -1,0 +1,54 @@
+{
+  "date_utc": "2026-12-10",
+  "tested_environment": "Codex Cloud, Python 3.12.14",
+  "dependency_install": {
+    "status": "passed",
+    "method": "uv sync --frozen in project-local virtual environment",
+    "packages_installed": 47,
+    "global_config_modified": false
+  },
+  "offline_tests": {
+    "passed": 61,
+    "deselected_live_tests": 4,
+    "includes": ["upstream test suite", "Indonesian prefix and MCP request locale regressions"]
+  },
+  "mcp_stdio": {
+    "status": "passed",
+    "tool_count": 16,
+    "entrypoint": "python scripts/check_keyword_runtime.py"
+  },
+  "codex_cli_configuration": {
+    "one_session_launcher": "passed: free_seo enabled with absolute local server path",
+    "project_config_auto_loading": "not active in the existing task; client/project trust and a new session may be required",
+    "global_configuration_modified": false
+  },
+  "live_checks": [
+    {
+      "source": "Google Autocomplete",
+      "seed": "digital marketing medan",
+      "language": "id",
+      "country": "id",
+      "http_status": 200,
+      "suggestions": 10,
+      "observed_at_utc": "2026-12-10T08:22:08Z",
+      "csv_and_json_export": "passed",
+      "search_volume_and_keyword_difficulty": "Unknown: autocomplete does not measure these fields"
+    },
+    {
+      "source": "Google Trends",
+      "keywords": ["digital marketing", "jasa seo"],
+      "geo": "ID",
+      "timeframe": "today 3-m",
+      "status": "passed",
+      "returned_dates": 92,
+      "metric": "relative interest, not monthly search volume"
+    }
+  ],
+  "not_tested": [
+    "Bing Webmaster data: owner API key not configured",
+    "Reddit live access",
+    "Future uptime of unofficial sources",
+    "Automatic loading in every Codex client"
+  ],
+  "user_data": "Runtime, cache, and research outputs are excluded from Git by .gitignore."
+}

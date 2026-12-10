@@ -43,7 +43,7 @@ Repo ini berisi instruksi kerja AI, bukan plugin WordPress dan belum berisi sour
 
 ## Biaya dan sumber
 
-File skill berlisensi MIT dan tidak memerlukan pembelian lisensi. Kuota AI serta biaya alat atau API pihak ketiga terpisah. Mulai dengan halaman publik dan ekspor data dari alat gratis atau akun yang sudah dimiliki; fitur berbayar bersifat opsional.
+Lima skill awal dari Corey Haines berlisensi MIT. Skill riset keyword tambahan di bawah diadaptasi dari Aaron He Zhu dengan lisensi Apache-2.0, dan alat datanya berlisensi MIT. Tidak diperlukan pembelian lisensi kode. Kuota AI serta biaya alat atau API pihak ketiga terpisah.
 
 Sumber: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills), dipin ke [commit 5b2b400](https://github.com/coreyhaines31/marketingskills/commit/5b2b400eec1e7e1cec76245a715d0b0d4fd2a9c1). File upstream disalin tanpa modifikasi.
 
@@ -51,3 +51,21 @@ Sumber: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketi
 - [Daftar sumber dan checksum Git](.agents/skills/SOURCES.json)
 
 Skill lain yang disebut pada bagian Related Skills belum ikut dipasang. Pasang hanya bila diperlukan untuk tugas berikutnya.
+
+## Riset keyword gratis
+
+Skill `keyword-research` dan alat data `free-seo-mcp` sudah dibundel ke repo ini. Perluasan pertanyaan bahasa Indonesia telah ditambahkan. Gunakan dari Codex:
+
+> Gunakan $keyword-research untuk mencari keyword digital marketing Medan, mengelompokkan intent, dan menyusun prioritas halaman. Jangan mengarang volume atau difficulty.
+
+Atau jalankan dari root repo:
+
+```bash
+python scripts/keyword_research.py --check
+python scripts/keyword_research.py "digital marketing medan"
+python scripts/keyword_research.py "jasa seo medan" --mode questions
+```
+
+Pada checkout baru, Python 3.11+ dan uv diperlukan untuk menyiapkan dependency lokal. Konfigurasi MCP proyek tersedia di `.codex/config.toml`; jika belum dimuat oleh sesi Codex, CLI tetap dapat digunakan. Detail: [panduan riset keyword](docs/keyword-research/README.md), [sumber dan perubahan lokal](docs/keyword-research/SOURCES.json), serta [hasil pengujian](docs/keyword-research/VERIFICATION.json).
+
+Hasil riset disimpan di `.local/research/` dan diabaikan Git. Autocomplete bukan volume pencarian; volume, KD, dan data kompetitor yang tidak tersedia tetap Unknown.

@@ -13,3 +13,5 @@ Repo ini digunakan untuk pekerjaan SEO dan digital marketing ditafebiyanpratiwi.
 - Jangan mengarang hasil kampanye, ranking, review, sertifikasi, alamat, jadwal, harga, atau volume keyword.
 - Jangan menyimpan kredensial, data pelanggan, atau laporan privat di repo publik ini.
 - Pertahankan isi vendored upstream. Untuk pembaruan, periksa diff dan perbarui `.agents/skills/SOURCES.json` serta lisensi bila diperlukan.
+- Untuk riset keyword, gunakan `.agents/skills/keyword-research/SKILL.md` dan CLI/MCP lokal yang dijelaskan di `docs/keyword-research/README.md`. Sumber tambahan serta adaptasi lokal dicatat terpisah di `docs/keyword-research/SOURCES.json`.
+- Autocomplete dan Trends bukan volume absolut Google; impresi GSC bukan volume pasar. Metrik yang belum tersedia tetap Unknown, bukan angka tebakan.

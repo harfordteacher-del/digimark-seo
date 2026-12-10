@@ -4,6 +4,13 @@
   "installed_at": "2026-11-21",
   "license": "MIT",
   "method": "Vendored copies of the five selected upstream skill directories; no installer scripts executed.",
+  "additional_installations": [
+    {
+      "name": "keyword-research and free-seo-mcp",
+      "manifest": "docs/keyword-research/SOURCES.json",
+      "licenses": ["Apache-2.0", "MIT"]
+    }
+  ],
   "skills": [
     {
       "name": "seo-audit",

@@ -1,0 +1,362 @@
+{
+  "installed_at": "2026-12-10",
+  "skill": {
+    "name": "keyword-research",
+    "path": ".agents/skills/keyword-research",
+    "upstream": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+    "upstream_commit": "aebb218a9b92cfb5aff0df029b890fbdf9919bb5",
+    "license": "Apache-2.0",
+    "adapted": true
+  },
+  "data_server": {
+    "name": "free-seo-mcp",
+    "path": "vendor/free-seo-mcp",
+    "upstream": "https://github.com/JohnWayneeee/free-seo-mcp",
+    "upstream_commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+    "license": "MIT"
+  },
+  "modifications": [
+    "Codex-specific keyword-research/SKILL.md, retaining upstream skill as UPSTREAM.md and its five reference files.",
+    "Indonesian question prefixes and alphabet in vendor/free-seo-mcp/src/free_seo_mcp/locales.py.",
+    "Additional Indonesian regression tests.",
+    "Project-local runtime, CLI export, stdio launcher, and optional one-session Codex launcher; no global configuration edits."
+  ],
+  "files": [
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "CHANGELOG.md",
+      "installed_path": "vendor/free-seo-mcp/CHANGELOG.md",
+      "upstream_git_blob_sha": "0fcff9fc9c1d8c7ae617c6e9b4888ed8d888f18f"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "LICENSE",
+      "installed_path": "vendor/free-seo-mcp/LICENSE",
+      "upstream_git_blob_sha": "69ff722f223e34e4c201ed76fa5c20eb012f9127"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "README.md",
+      "installed_path": "vendor/free-seo-mcp/README.md",
+      "upstream_git_blob_sha": "845181bb940ebc512c372e4c03aa3780faf1e4c6"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "pyproject.toml",
+      "installed_path": "vendor/free-seo-mcp/pyproject.toml",
+      "upstream_git_blob_sha": "08ea325002da12dede05b68f07c6a81f60752c13"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/__init__.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/__init__.py",
+      "upstream_git_blob_sha": "3dc1f76bc69e3f559bee6253b24fc93acee9e1f9"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/analysis/__init__.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/analysis/__init__.py",
+      "upstream_git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/analysis/estimate.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/analysis/estimate.py",
+      "upstream_git_blob_sha": "7a59d17b3cfc8be2ddd789bdbda11c77df7c117b"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/analysis/scoring.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/analysis/scoring.py",
+      "upstream_git_blob_sha": "d22c291b4097bbccfe447c61845ca6fca1a9212f"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/cache.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/cache.py",
+      "upstream_git_blob_sha": "27346ea1aab942a105e11f606e07423c9000cdbe"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/config.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/config.py",
+      "upstream_git_blob_sha": "074f8af64717b628354151b2a84e85c53329aaa3"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/http.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/http.py",
+      "upstream_git_blob_sha": "60b4060ba398e3ff1593d9d09db5ebe009bbdce7"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/locales.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/locales.py",
+      "upstream_git_blob_sha": "1ec9cc821f4c02f9e0afe849761331a20110cf39"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/models_autocomplete.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/models_autocomplete.py",
+      "upstream_git_blob_sha": "233893d4da884bd7d41c35b239ff33939feeb282"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/models_data.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/models_data.py",
+      "upstream_git_blob_sha": "55c59db8f502353e1a8bd7e49af499cca95f06df"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/models_research.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/models_research.py",
+      "upstream_git_blob_sha": "a480a770e9156b85c1104649a7500e0e1c0e3e61"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/server.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/server.py",
+      "upstream_git_blob_sha": "6dfe9cb9c54a2c73eccb376c24c3434b439bdf81"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/sources/__init__.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/sources/__init__.py",
+      "upstream_git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/sources/autocomplete.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/sources/autocomplete.py",
+      "upstream_git_blob_sha": "d12ee4ab7a9fad8b72b57fbe87cc008958074c9e"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/sources/bing_webmaster.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/sources/bing_webmaster.py",
+      "upstream_git_blob_sha": "5768abb1b29d0e35b3c624942654e9bb14d46ccb"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/sources/reddit.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/sources/reddit.py",
+      "upstream_git_blob_sha": "a3e964cf25b2c55b22bc0f62e3dd1c2b6e3ff486"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/sources/site.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/sources/site.py",
+      "upstream_git_blob_sha": "6317b7fc41c2f5b75f95adde925802d20d3c84c2"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/sources/trends.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/sources/trends.py",
+      "upstream_git_blob_sha": "4fe5e1c0d26084199ff954673573c967df06a53c"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/state.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/state.py",
+      "upstream_git_blob_sha": "60229b24028034ae8da715623d45b69919217cb4"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/storage.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/storage.py",
+      "upstream_git_blob_sha": "f38178cf78aa9c87249bf9d1e7ac9ee2d59a7b18"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/tools/__init__.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/tools/__init__.py",
+      "upstream_git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/tools/autocomplete.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/tools/autocomplete.py",
+      "upstream_git_blob_sha": "8afe80171e2691a5390142482422f5fd6eb167bb"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/tools/bing.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/tools/bing.py",
+      "upstream_git_blob_sha": "491b2dd2923cecb266504f9489b67d7cd65b8bbf"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/tools/reddit.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/tools/reddit.py",
+      "upstream_git_blob_sha": "f798a0e33a53f9ffbd17da6b53897bcb9b6e4570"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/tools/site.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/tools/site.py",
+      "upstream_git_blob_sha": "050e9f5923889f93cb16699e93a460c28e236f36"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/tools/storage.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/tools/storage.py",
+      "upstream_git_blob_sha": "043bce6a7a6aad212f8b51424c263ac6e9ab3bed"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "src/free_seo_mcp/tools/trends.py",
+      "installed_path": "vendor/free-seo-mcp/src/free_seo_mcp/tools/trends.py",
+      "upstream_git_blob_sha": "9fac60deda088a19255722aa5c110c1a48d21007"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "tests/conftest.py",
+      "installed_path": "vendor/free-seo-mcp/tests/conftest.py",
+      "upstream_git_blob_sha": "76aa1635fef0c53763c5a6435e39c06ac6e484fc"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "tests/test_autocomplete.py",
+      "installed_path": "vendor/free-seo-mcp/tests/test_autocomplete.py",
+      "upstream_git_blob_sha": "4055742428300fd311d9ef8eb51284f50e48fc71"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "tests/test_bing.py",
+      "installed_path": "vendor/free-seo-mcp/tests/test_bing.py",
+      "upstream_git_blob_sha": "3b857fc2272bfb32652edcca9a0839f9877ae7b4"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "tests/test_estimate.py",
+      "installed_path": "vendor/free-seo-mcp/tests/test_estimate.py",
+      "upstream_git_blob_sha": "1a4ea13ea12300d30aac3ad383ef8006dbad9111"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "tests/test_reddit.py",
+      "installed_path": "vendor/free-seo-mcp/tests/test_reddit.py",
+      "upstream_git_blob_sha": "7c09a5f3d36cbcfa47d948d90f9e614d95d80a4a"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "tests/test_server.py",
+      "installed_path": "vendor/free-seo-mcp/tests/test_server.py",
+      "upstream_git_blob_sha": "2b23930987a334e37957c46ebce5f09926e276ee"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "tests/test_site.py",
+      "installed_path": "vendor/free-seo-mcp/tests/test_site.py",
+      "upstream_git_blob_sha": "f11733d1337605a96b1b060c4b6c2c4615d2236c"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "tests/test_storage.py",
+      "installed_path": "vendor/free-seo-mcp/tests/test_storage.py",
+      "upstream_git_blob_sha": "c2617b79bab4935e6ce3db4f723b29d15bceb640"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "tests/test_trends.py",
+      "installed_path": "vendor/free-seo-mcp/tests/test_trends.py",
+      "upstream_git_blob_sha": "5868c4217efe616fbe4bc341eaa57d16dfc69ab4"
+    },
+    {
+      "repository": "JohnWayneeee/free-seo-mcp",
+      "commit": "4d377bf6b7265ef2ea4c966c47546e9163b292e3",
+      "upstream_path": "uv.lock",
+      "installed_path": "vendor/free-seo-mcp/uv.lock",
+      "upstream_git_blob_sha": "b4d9bc99e9ad9ed8fc36ca30acb7acef4b60ecd7"
+    },
+    {
+      "repository": "aaron-he-zhu/aaron-marketing-skills",
+      "commit": "aebb218a9b92cfb5aff0df029b890fbdf9919bb5",
+      "upstream_path": "LICENSE",
+      "installed_path": ".agents/skills/keyword-research/LICENSE",
+      "upstream_git_blob_sha": "41889521f7dedb506da3ce1c9998b78965e45e6e"
+    },
+    {
+      "repository": "aaron-he-zhu/aaron-marketing-skills",
+      "commit": "aebb218a9b92cfb5aff0df029b890fbdf9919bb5",
+      "upstream_path": "seo-geo/survey/keyword-research/SKILL.md",
+      "installed_path": ".agents/skills/keyword-research/UPSTREAM.md",
+      "upstream_git_blob_sha": "2075023be8e54bb8562de9e541abc782a2f04cdf"
+    },
+    {
+      "repository": "aaron-he-zhu/aaron-marketing-skills",
+      "commit": "aebb218a9b92cfb5aff0df029b890fbdf9919bb5",
+      "upstream_path": "seo-geo/survey/keyword-research/references/example-report.md",
+      "installed_path": ".agents/skills/keyword-research/references/example-report.md",
+      "upstream_git_blob_sha": "3c0a0f495a21aef319bd9b8be8a4197b728c6290"
+    },
+    {
+      "repository": "aaron-he-zhu/aaron-marketing-skills",
+      "commit": "aebb218a9b92cfb5aff0df029b890fbdf9919bb5",
+      "upstream_path": "seo-geo/survey/keyword-research/references/instructions-detail.md",
+      "installed_path": ".agents/skills/keyword-research/references/instructions-detail.md",
+      "upstream_git_blob_sha": "b7e501753300d1d4741d8c22f169fb94998ce353"
+    },
+    {
+      "repository": "aaron-he-zhu/aaron-marketing-skills",
+      "commit": "aebb218a9b92cfb5aff0df029b890fbdf9919bb5",
+      "upstream_path": "seo-geo/survey/keyword-research/references/keyword-intent-taxonomy.md",
+      "installed_path": ".agents/skills/keyword-research/references/keyword-intent-taxonomy.md",
+      "upstream_git_blob_sha": "478bebafe77bd5565cffd13b2af70f694106bff3"
+    },
+    {
+      "repository": "aaron-he-zhu/aaron-marketing-skills",
+      "commit": "aebb218a9b92cfb5aff0df029b890fbdf9919bb5",
+      "upstream_path": "seo-geo/survey/keyword-research/references/keyword-prioritization-framework.md",
+      "installed_path": ".agents/skills/keyword-research/references/keyword-prioritization-framework.md",
+      "upstream_git_blob_sha": "aa7025b7d2ef88f646290ac5d75126d652d8bc14"
+    },
+    {
+      "repository": "aaron-he-zhu/aaron-marketing-skills",
+      "commit": "aebb218a9b92cfb5aff0df029b890fbdf9919bb5",
+      "upstream_path": "seo-geo/survey/keyword-research/references/topic-cluster-templates.md",
+      "installed_path": ".agents/skills/keyword-research/references/topic-cluster-templates.md",
+      "upstream_git_blob_sha": "9437d813b626d27e967e13cd0e5383b1049f93f5"
+    }
+  ]
+}

@@ -1,6 +1,26 @@
 {
   "date_utc": "2026-12-10",
-  "repository_branch": "codex/keyword-research-free",
+  "repository_branch": "main",
+  "network_fix_verification": {
+    "date_utc": "2026-12-10",
+    "base_commit": "bba1be2ced93c052fb3c3035ac9c3cd5e9ae3a5e",
+    "issue": "MCP subprocess network requests failed when proxy/CA environment variables were not forwarded.",
+    "fix": "Forward an explicit network-variable allowlist in project config, the Codex launcher, and the stdio checker.",
+    "offline_tests_passed": 63,
+    "deselected_live_tests": 4,
+    "mcp_tool_count": 16,
+    "live_mcp_check": {
+      "seed": "jasa seo medan",
+      "language": "id",
+      "country": "id",
+      "http_status": 200,
+      "suggestions": 1
+    },
+    "proxy_or_credential_values_stored_in_repo": false,
+    "tls_verification_disabled": false,
+    "latest_google_trends_observation": "HTTP 429 rate limit; no availability guarantee or repeated retry used to bypass it.",
+    "historical_checks_below": "Initial installation results, retained as historical evidence."
+  },
   "tested_environment": "Codex Cloud, Python 3.12.14",
   "dependency_install": {
     "status": "passed",

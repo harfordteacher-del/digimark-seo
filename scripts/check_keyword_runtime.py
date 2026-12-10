@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import sys
 
-from seo_runtime import ROOT, bootstrap
+from seo_runtime import ROOT, bootstrap, mcp_network_environment
 
 bootstrap(Path(__file__).resolve())
 
@@ -17,6 +17,7 @@ async def check():
         command=sys.executable,
         args=[str(ROOT / "scripts" / "start_free_seo.py")],
         cwd=str(ROOT),
+        env=mcp_network_environment(),
     )
     async with Client(parameters, raise_exceptions=True, read_timeout_seconds=30) as client:
         names = sorted(t.name for t in (await client.list_tools()).tools)

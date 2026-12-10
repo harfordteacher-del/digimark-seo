@@ -6,7 +6,7 @@ import shutil
 import subprocess
 import sys
 
-from seo_runtime import ROOT, PROJECT, VENV, sync_dependencies
+from seo_runtime import ROOT, PROJECT, VENV, MCP_NETWORK_ENV, sync_dependencies
 
 
 if __name__ == "__main__":
@@ -20,6 +20,7 @@ if __name__ == "__main__":
         codex, "-C", str(ROOT),
         "-c", "mcp_servers.free_seo.command=" + json.dumps(str(executable)),
         "-c", "mcp_servers.free_seo.args=" + json.dumps([str(ROOT / "scripts" / "start_free_seo.py")]),
+        "-c", "mcp_servers.free_seo.env_vars=" + json.dumps(list(MCP_NETWORK_ENV)),
         "-c", "mcp_servers.free_seo.startup_timeout_sec=90",
         "-c", "mcp_servers.free_seo.tool_timeout_sec=240",
         *sys.argv[1:],

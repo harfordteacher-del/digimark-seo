@@ -11,7 +11,7 @@ Ini pemasangan ke repo dan lingkungan kerja Cloud saat tugas dikerjakan, bukan p
 
 ## Mulai dari Codex
 
-Pilih repo `harfordteacher-del/digimark-seo`, branch `codex/keyword-research-free`, lalu mulai tugas baru. Setelah pull request instalasi digabung, paket juga tersedia dari `main`. Bila client meminta meninjau/trust konfigurasi proyek, periksa `.codex/config.toml` terlebih dahulu. File itu hanya menjalankan server lokal dari repo ini.
+Pilih repo `harfordteacher-del/digimark-seo`, branch `main`, lalu mulai tugas baru. Bila client meminta meninjau/trust konfigurasi proyek, periksa `.codex/config.toml` terlebih dahulu. File itu hanya menjalankan server lokal dari repo ini.
 
 Kirim prompt:
 
@@ -64,7 +64,7 @@ python scripts/codex_keywords.py mcp get free_seo --json
 
 Tanpa key Bing atau angka acuan yang valid, tool tidak dapat menghasilkan volume absolut yang dapat dipertanggungjawabkan. GSC mengukur impresi website, bukan seluruh volume pasar. Skill tidak membuat angka KD Ahrefs, backlink, atau estimasi traffic kompetitor yang tidak tersedia.
 
-Autocomplete dan Trends menggunakan endpoint tidak resmi. Error 403/429, perubahan endpoint, atau hasil kosong bisa terjadi; hasil kosong bukan bukti tidak ada pencarian. Launcher memakai proxy dan kepercayaan sertifikat bawaan lingkungan, tanpa mematikan verifikasi TLS.
+Autocomplete dan Trends menggunakan endpoint tidak resmi. Error 403/429, perubahan endpoint, atau hasil kosong bisa terjadi; hasil kosong bukan bukti tidak ada pencarian. Konfigurasi proyek, launcher sesi, dan pemeriksaan stdio meneruskan hanya nama variabel proxy/CA yang diperlukan dari lingkungan asal. Nilai proxy atau kredensial tidak ditulis ke repo, dan verifikasi TLS tetap aktif. Pada lingkungan Cloud yang mewajibkan proxy, startup yang sukses belum membuktikan akses sumber live; uji autocomplete melalui MCP juga perlu dijalankan.
 
 ## Pemeliharaan
 

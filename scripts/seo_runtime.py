@@ -10,6 +10,18 @@ ROOT = Path(__file__).resolve().parents[1]
 PROJECT = ROOT / "vendor" / "free-seo-mcp"
 VENV = PROJECT / ".venv"
 
+# Forward existing network settings to MCP subprocesses, never all environment
+# variables and never a hardcoded proxy or credential value.
+MCP_NETWORK_ENV = (
+    "HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY", "NO_PROXY",
+    "http_proxy", "https_proxy", "all_proxy", "no_proxy",
+    "SSL_CERT_FILE", "SSL_CERT_DIR", "REQUESTS_CA_BUNDLE", "CURL_CA_BUNDLE",
+)
+
+
+def mcp_network_environment() -> dict[str, str]:
+    return {name: os.environ[name] for name in MCP_NETWORK_ENV if os.environ.get(name)}
+
 
 def bootstrap(script: Path) -> None:
     os.environ.setdefault("UV_CACHE_DIR", str(ROOT / ".local" / "uv-cache"))

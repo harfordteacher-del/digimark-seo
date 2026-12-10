@@ -11,7 +11,7 @@ Ini pemasangan ke repo dan lingkungan kerja Cloud saat tugas dikerjakan, bukan p
 
 ## Mulai dari Codex
 
-Pilih repo `harfordteacher-del/digimark-seo`, branch `main`, lalu mulai tugas baru. Bila client meminta meninjau/trust konfigurasi proyek, periksa `.codex/config.toml` terlebih dahulu. File itu hanya menjalankan server lokal dari repo ini.
+Pilih repo `harfordteacher-del/digimark-seo`, branch `codex/keyword-research-free`, lalu mulai tugas baru. Setelah pull request instalasi digabung, paket juga tersedia dari `main`. Bila client meminta meninjau/trust konfigurasi proyek, periksa `.codex/config.toml` terlebih dahulu. File itu hanya menjalankan server lokal dari repo ini.
 
 Kirim prompt:
 
